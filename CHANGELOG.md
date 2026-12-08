@@ -17,3 +17,7 @@
 ## 2026-12-08 README navigation
 
 - Linked the design-reference record from the project homepage and aligned the reference notes with the current generic Skill scope.
+
+## 2026-12-09
+
+- Recorded the maintainer’s rights confirmation for the prior transcript collection. The corpus remains absent from `main`; no corpus files were changed or restored.
