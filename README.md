@@ -46,3 +46,7 @@
 仓库不收集输入；你提交给 AI 助手的内容会按所用平台及其隐私设置处理。请不要粘贴他人身份信息、账户凭证或未经授权的聊天记录。
 
 请通过 [GitHub Issues](https://github.com/michalflowers245-alt/anti-fraud-reasoning-skill/issues) 提交可复现的问题。维护规则见 [CONTRIBUTING.md](CONTRIBUTING.md)，变更见 [CHANGELOG.md](CHANGELOG.md)，设计参考见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。MIT 只覆盖仓库注明的原创内容，详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+
+### 当前公开材料复核（2026-12-08）
+
+当前公开分支仍包含 `老周横眉文案合集.md` 与 `老周横眉思想全书.md`。文件说明其内容来自第三方 YouTube 频道，前者收录 281 条视频音频转写，后者据转写归纳。仓库没有记录这些原作和转写合集的再分发许可或授权凭证，因此权利状态按**未核实**处理；这两份文件仍可从 GitHub 下载，且不受 MIT 许可覆盖。`LICENSE-SCOPE.md` 只是范围说明，不构成授权。核实权利人许可前，请勿复用或再发布这两份整理材料；若无法确认授权，后续公开版应移除或替换它们。此次只补充说明，没有改动语料。
