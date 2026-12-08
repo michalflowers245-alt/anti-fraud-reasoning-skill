@@ -13,3 +13,7 @@
 - Replaced creator-specific and corpus-dependent instructions with a general evidence-first scam and claim analysis workflow.
 - Removed the third-party transcript collection and derived compilation from the current `main` tree because redistribution permission was not documented.
 - Preserved the existing Git history; earlier commits still contain the previous files.
+
+## 2026-12-08 README navigation
+
+- Linked the design-reference record from the project homepage and aligned the reference notes with the current generic Skill scope.

@@ -33,7 +33,7 @@ Skill 默认输出结论与置信程度、事实/推断/未知、利益机制、
 
 ## 维护与反馈
 
-通过 [GitHub Issues](https://github.com/michalflowers245-alt/anti-fraud-reasoning-skill/issues) 报告可复现的问题。维护规则见 [CONTRIBUTING.md](CONTRIBUTING.md)，修改记录见 [CHANGELOG.md](CHANGELOG.md)。MIT 仅覆盖当前公开分支中的原创 Skill 和说明，见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+通过 [GitHub Issues](https://github.com/michalflowers245-alt/anti-fraud-reasoning-skill/issues) 报告可复现的问题。维护规则见 [CONTRIBUTING.md](CONTRIBUTING.md)，修改记录见 [CHANGELOG.md](CHANGELOG.md)。MIT 仅覆盖当前公开分支中的原创 Skill 和说明，见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。对标项目及核查日期见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
 
 ## 公开版本说明
 
